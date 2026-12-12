@@ -11,7 +11,7 @@ def build():
         html = f.read()
 
     sample_sum = add(10, 20)
-    html = html.replace("Sample sum (10 + 20) = 30", f"Sample sum (10 + 20) = {sample_sum}")
+    html = html.replace("Sample sum (10 + 20) = 40", f"Sample sum (10 + 20) = {sample_sum}")
 
     with open(os.path.join(dist_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
